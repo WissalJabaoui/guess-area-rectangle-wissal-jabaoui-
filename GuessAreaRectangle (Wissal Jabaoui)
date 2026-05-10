@@ -1,0 +1,22 @@
+def main():
+    print("--- Rectangle Area Guessing Game ---")
+#made by: wissal jabaoui
+# 1. Ask the user for the length and width
+# We use float() so the user can enter decimals if they want
+length = float(input("Enter the length of the rectangle: "))
+width = float(input("Enter the width of the rectangle: "))
+
+# 2. Ask the user to guess the area
+user_guess = float(input("What do you think the area is? "))
+
+# 3. Calculate the actual area
+correct_area = length * width
+
+# 4. Check if the guess is right or wrong
+    if user_guess == correct_area:
+        print("Correct! You got the number right.")
+    else:
+        print(f"Not quite. The correct answer was {correct_area}.")
+
+if __name__ == "__main__":
+    main()
